@@ -85,10 +85,6 @@ print(df.head())
 print(df.groupby("architecture")[["rel_perf_index", "perf_per_100w"]].mean().round(2))
 ```
 
-## Визуализация
-
-![Performance and Efficiency by Architecture](charts/architecture_performance_efficiency.png)
-
 ## Ограничения и лицензия
 
 - Для `13` из `60` моделей (преимущественно ноутбучных GPU и отдельных ревизий без фиксированной розничной цены) значения `msrp_usd` и производного `perf_per_100usd` оставлены как `NaN` без искусственного заполнения.
